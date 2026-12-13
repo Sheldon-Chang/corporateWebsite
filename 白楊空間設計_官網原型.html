@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白楊空間設計｜室內設計・老屋翻新・商業空間</title>
+<meta name="description" content="新竹、台北、台中室內設計與老屋翻新。線上預約丈量、裝修費用試算、施工進度查詢。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap">
+<style>
+:root{--bg:#f6f3ee;--paper:#fffdf9;--ink:#2b2620;--mut:#7a7066;--line:#e5ddd2;--acc:#a8573a;--acc2:#8c4429;--soft:#efe5d9;--deep:#2f3a33;--ok:#4d7a52;--r:14px}
+[data-theme=olive]{--acc:#5f7140;--acc2:#4b5a31;--soft:#e8ead9;--deep:#2b3324}
+[data-theme=navy]{--acc:#2f5b7c;--acc2:#244862;--soft:#e1e9ef;--deep:#1f2c38}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1,h2,h3,.serif{font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;line-height:1.3;margin:0;font-weight:700}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 24px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;min-height:46px;white-space:nowrap}
+.btn:hover{background:var(--acc2)}
+.btn.line{background:transparent;border:1.5px solid currentColor;color:inherit}
+.btn.sm{padding:6px 14px;min-height:34px;font-size:14px}
+.btn.dark{background:var(--deep)}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.demo{background:var(--deep);color:#d9d3c8;font-size:13px;text-align:center;padding:6px 12px}
+/* header */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:22px;height:74px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo b{font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:21px;letter-spacing:.12em}
+.logo small{display:block;font-size:10px;letter-spacing:.28em;color:var(--mut);line-height:1}
+nav.main{display:flex;gap:2px;margin-left:auto}
+nav.main a{padding:8px 13px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--ink)}
+nav.main a.on{background:var(--soft);font-weight:700}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);font-size:20px}
+.mnav{display:none}
+@media(max-width:1020px){nav.main{display:none}.burger{display:block}.hd .btn{display:none}
+ .mnav.on{display:flex;flex-direction:column;padding:8px 24px 18px;border-top:1px solid var(--line)}
+ .mnav a{padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px}}
+/* sections */
+section{padding:90px 0}
+.eyebrow{font-size:13px;letter-spacing:.3em;color:var(--acc);font-weight:700}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:36px;flex-wrap:wrap}
+.sh h2{font-size:clamp(28px,3.6vw,40px);margin-top:8px}
+.sh p{color:var(--mut);max-width:34em;margin:10px 0 0}
+.more{color:var(--acc);font-weight:700;text-decoration:none}
+/* hero */
+.hero{padding:44px 0 70px}
+.hero-g{display:grid;grid-template-columns:1fr 1.08fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,62px);font-weight:900;letter-spacing:.02em;margin:16px 0 20px}
+.hero p.lead{font-size:18px;color:var(--mut);max-width:30em;margin:0 0 30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{position:relative}
+.hero-art .frame{border-radius:200px 200px 18px 18px;overflow:hidden;aspect-ratio:4/4.3;box-shadow:0 30px 60px rgba(60,40,20,.15)}
+.hero-art .frame svg{width:100%;height:100%;display:block}
+.hero-art .chip{position:absolute;left:-28px;bottom:48px;background:var(--paper);border-radius:14px;padding:14px 18px;box-shadow:0 12px 30px rgba(0,0,0,.1);font-size:14px}
+.hero-art .chip b{display:block;font-size:22px;font-family:"Noto Serif TC","Noto Serif CJK TC",serif}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:54px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:22px 10px;text-align:center}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:34px;color:var(--acc)}
+.stats span{font-size:14px;color:var(--mut)}
+@media(max-width:860px){.hero-g{grid-template-columns:1fr;gap:34px}.hero-art{order:-1}.hero-art .chip{left:12px;bottom:12px}.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc .c{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px}
+.svc .ic{width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center;margin-bottom:16px;color:var(--acc)}
+.svc h3{font-size:21px;margin-bottom:8px}
+.svc p{color:var(--mut);font-size:15px;margin:0 0 12px}
+.svc ul{margin:0;padding-left:18px;font-size:14px;color:var(--mut)}
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;text-align:left;padding:0;transition:transform .2s,box-shadow .2s}
+.case:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(60,40,20,.12)}
+.case .im{aspect-ratio:4/3;overflow:hidden}.case .im svg{width:100%;height:100%;display:block}
+.case .ct{padding:18px 20px 20px}
+.case h3{font-size:20px}
+.case .meta{font-size:13px;color:var(--mut);margin-top:4px}
+.tg{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--acc);margin-right:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.fchip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 16px;font-size:14px}
+.fchip.on{background:var(--deep);border-color:var(--deep);color:#fff}
+@media(max-width:960px){.cases{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cases{grid-template-columns:1fr}}
+/* process */
+.proc{display:grid;grid-template-columns:repeat(6,1fr);gap:0;counter-reset:p}
+.proc div{padding:0 14px 0 0;position:relative}
+.proc div::before{counter-increment:p;content:"0" counter(p);display:block;font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:30px;color:var(--acc);font-weight:700}
+.proc div::after{content:"";position:absolute;top:24px;left:52px;right:10px;height:1px;background:var(--line)}
+.proc div:last-child::after{display:none}
+.proc b{display:block;font-size:17px;margin:8px 0 4px}
+.proc span{font-size:14px;color:var(--mut)}
+@media(max-width:900px){.proc{grid-template-columns:repeat(2,1fr);gap:24px}.proc div::after{display:none}}
+/* band */
+.band{background:var(--deep);color:#efe9df;border-radius:24px;padding:48px 52px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.band h2{font-size:34px;color:#fff}
+.band p{color:#cfc6b8}
+@media(max-width:860px){.band{grid-template-columns:1fr;padding:32px 26px}}
+/* estimate */
+.est label{display:block;font-size:14px;color:#cfc6b8;margin:14px 0 6px}
+.est input[type=range]{width:100%;accent-color:var(--acc)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{flex:1;border:1px solid rgba(255,255,255,.25);background:transparent;color:#efe9df;border-radius:10px;padding:8px 10px;font-size:14px;min-width:80px}
+.seg button.on{background:#fff;color:var(--deep);font-weight:700;border-color:#fff}
+.est .res{margin-top:20px;background:rgba(255,255,255,.08);border-radius:14px;padding:16px 18px}
+.est .res b{font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:30px;color:#fff;display:block}
+/* testimonials, news, faq */
+.tst{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tst div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.tst p{margin:0 0 14px;font-size:15.5px}
+.tst small{color:var(--mut)}
+@media(max-width:860px){.tst{grid-template-columns:1fr}}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.nw{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;cursor:pointer;text-align:left}
+.nw time{font-size:13px;color:var(--mut)}
+.nw h3{font-size:19px;margin:6px 0 8px}
+.nw p{font-size:14.5px;color:var(--mut);margin:0}
+@media(max-width:860px){.news{grid-template-columns:1fr}}
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+.faq summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"＋";color:var(--acc)}
+.faq details[open] summary::after{content:"－"}
+.faq p{color:var(--mut);margin:10px 0 0}
+/* page head */
+.ph{padding:56px 0 20px}
+.ph h1{font-size:clamp(32px,4.4vw,48px);margin-top:10px}
+.ph p{color:var(--mut);max-width:40em;margin:12px 0 0}
+/* forms */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px}
+.fm{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fm label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.fm .w{grid-column:1/-1}
+.fm input,.fm select,.fm textarea{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:11px 14px;font-weight:400;font-size:16px}
+.fm textarea{min-height:110px;resize:vertical}
+.fm .err{border-color:#c0392b}
+.fm small{font-weight:400;color:var(--mut)}
+@media(max-width:640px){.fm{grid-template-columns:1fr}.card{padding:22px}}
+.steps{display:flex;gap:8px;margin-bottom:26px}
+.steps div{flex:1;border-top:4px solid var(--line);padding-top:8px;font-size:13px;font-weight:700;color:var(--mut)}
+.steps div.on{border-color:var(--acc);color:var(--ink)}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:14px 16px;text-align:left}
+.opt b{display:block}.opt small{color:var(--mut);font-size:13px}
+.opt.on{border-color:var(--acc);background:var(--soft)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .h{font-size:12px;color:var(--mut);text-align:center}
+.cal button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:8px 0;font-size:15px}
+.cal button:disabled{opacity:.35;cursor:not-allowed;background:transparent}
+.cal button.on{border-color:var(--acc);background:var(--acc);color:#fff;font-weight:700}
+.slots{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.slots button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px}
+.slots button.on{border-color:var(--acc);background:var(--soft);font-weight:700}
+.slots button:disabled{text-decoration:line-through;opacity:.4}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+.side h3{font-size:20px;margin-bottom:10px}
+.side .row{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.side .row span:first-child{color:var(--mut);width:84px;flex:none}
+.map{border-radius:14px;overflow:hidden;margin-top:16px;border:1px solid var(--line)}
+/* track */
+.tl{position:relative;margin-top:10px}
+.tl .st{display:grid;grid-template-columns:28px 1fr auto;gap:14px;padding:12px 0;align-items:start}
+.tl .dot{width:18px;height:18px;border-radius:50%;border:3px solid var(--line);background:#fff;margin-top:5px;position:relative;z-index:1}
+.tl .st.done .dot{background:var(--ok);border-color:var(--ok)}
+.tl .st.cur .dot{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 20%,transparent)}
+.tl::before{content:"";position:absolute;left:8px;top:20px;bottom:20px;width:2px;background:var(--line)}
+.tl b{display:block}.tl small{color:var(--mut)}
+.prog{height:10px;background:var(--soft);border-radius:9px;overflow:hidden;margin:8px 0 4px}
+.prog i{display:block;height:100%;background:var(--acc)}
+/* footer */
+footer{background:var(--deep);color:#cfc6b8;padding:56px 0 30px;margin-top:60px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer h4{color:#fff;margin:0 0 12px;font-size:16px}
+footer p,footer a{font-size:14px;margin:4px 0;display:block;text-decoration:none}
+footer .cp{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:16px;font-size:13px;color:#a39a8c}
+@media(max-width:860px){.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.fab{right:12px;bottom:12px}.fab a{width:46px;height:46px;font-size:12px}}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;flex-direction:column;gap:10px}
+.fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.2);font-size:13px}
+/* modal */
+.mask{position:fixed;inset:0;background:rgba(30,24,18,.55);z-index:60;display:none;align-items:flex-start;justify-content:center;padding:4vh 14px;overflow:auto}
+.mask.on{display:flex}
+.modal{background:var(--paper);border-radius:20px;width:min(980px,100%);position:relative;overflow:hidden}
+.modal .x{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:22px;z-index:3}
+.ba{position:relative;aspect-ratio:16/9;overflow:hidden;user-select:none}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.ba .handle::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--ink);font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.ba .lb{position:absolute;top:14px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.mb{padding:28px 32px 32px}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.kv div{background:var(--soft);border-radius:12px;padding:12px 14px}
+.kv small{display:block;color:var(--mut);font-size:12px}.kv b{font-size:17px}
+@media(max-width:640px){.kv{grid-template-columns:repeat(2,1fr)}.mb{padding:20px}}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);opacity:0;background:var(--deep);color:#fff;padding:12px 20px;border-radius:999px;z-index:90;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* admin */
+.adm{display:grid;grid-template-columns:230px 1fr;min-height:100vh;background:#f2f1ee}
+.adm aside{background:var(--deep);color:#d9d3c8;padding:20px 12px;position:sticky;top:0;height:100vh}
+.adm aside .lg{font-family:"Noto Serif TC","Noto Serif CJK TC",serif;color:#fff;font-size:19px;padding:4px 12px 20px;letter-spacing:.1em}
+.adm aside .lg small{display:block;font-family:"Noto Sans TC","Noto Sans CJK TC",sans-serif;font-size:11px;color:#a39a8c;letter-spacing:0}
+.adm aside button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:none;color:inherit;padding:10px 12px;border-radius:10px;font-size:15px}
+.adm aside button.on{background:#fff;color:var(--deep);font-weight:700}
+.adm aside .cnt{margin-left:auto;background:var(--acc);color:#fff;font-size:11px;border-radius:99px;padding:0 7px}
+.adm main{padding:26px 32px 60px;min-width:0}
+.adm .top{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.adm .top h1{font-family:"Noto Sans TC","Noto Sans CJK TC",sans-serif;font-size:23px}
+.adm .top .sp{flex:1}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kp div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.kp small{color:var(--mut)}.kp b{display:block;font-size:27px}
+.pn{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}
+.pn h3{font-family:"Noto Sans TC","Noto Sans CJK TC",sans-serif;font-size:16px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12.5px;color:var(--mut);background:#faf8f4}
+.s{display:inline-block;font-size:12px;font-weight:700;padding:1px 9px;border-radius:99px;white-space:nowrap}
+.s0{background:#fde8e1;color:#b2432a}.s1{background:#fdf0dc;color:#94600f}.s2{background:#e3ecf7;color:#2f5b7c}.s3{background:#e2efe3;color:#3d6b42}.s4{background:#eee;color:#777}
+.adm .fm input,.adm .fm select,.adm .fm textarea{font-size:15px;padding:9px 12px}
+.gp{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fff;font-family:arial,sans-serif;max-width:600px}
+.gp .u{font-size:13px;color:#4d5156}.gp .t{color:#1a0dab;font-size:19px;margin:2px 0;line-height:1.3}.gp .d{font-size:14px;color:#4d5156;line-height:1.5}
+.cc{font-size:12px;font-weight:400}.cc.bad{color:#c0392b}
+.mini{display:flex;gap:6px;flex-wrap:wrap}
+.thm{width:46px;height:46px;border-radius:12px;border:3px solid transparent}
+.thm.on{border-color:var(--ink)}
+.admbar{display:none}
+@media(max-width:900px){.adm{grid-template-columns:1fr}.adm aside{display:none}.admbar{display:flex;overflow-x:auto;gap:6px;padding:10px 12px;background:var(--deep);position:sticky;top:0;z-index:5}
+ .admbar button{flex:none;border:0;background:rgba(255,255,255,.08);color:#d9d3c8;border-radius:999px;padding:6px 14px;font-size:14px}.admbar button.on{background:#fff;color:var(--deep);font-weight:700}
+ .adm main{padding:16px 14px 60px}.kp{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="mask" id="mask"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+/* ================= 資料 ================= */
+const KEY='poplar-demo-v1';
+const pad=n=>String(n).padStart(2,'0');
+const dstr=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const addD=(n,b=new Date())=>{const d=new Date(b);d.setDate(d.getDate()+n);return d};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+const W='日一二三四五六';
+const STAGES=['丈量','設計提案','簽約','拆除','水電','泥作','木作','油漆','系統櫃','清潔驗收'];
+const LSTAT=['新進','已聯絡','已報價','成交','未成交'];
+function seed(){
+  const today=new Date();
+  return{
+  settings:{name:'白楊空間設計',en:'POPLAR INTERIOR STUDIO',phone:'03-555-0188',line:'@poplar-demo',email:'hello@poplar.example',addr:'新竹縣竹北市光明六路 100 號 3 樓',hours:'週一至週六 10:00–19:00',theme:'clay'},
+  hero:{eyebrow:'新竹・台北・台中 室內設計',title:'先把生活想清楚，\n再把空間做出來',lead:'從丈量、平面配置到施工監造，同一組團隊負責到交屋。報價逐項列出，施工進度可以隨時上網查詢。'},
+  stats:[['12','年設計經驗'],['286','完工案件'],['93%','如期交屋'],['48h','內回覆詢問']],
+  services:[
+    {t:'住宅設計',d:'新成屋、預售屋客變、全室規劃。',l:['預售屋客變圖面','收納與動線規劃','燈光與材質配置'],ic:'home'},
+    {t:'老屋翻新',d:'20 年以上的公寓與透天，從管線開始重做。',l:['水電管線全面更新','浴室防水重做','格局調整與採光'],ic:'tool'},
+    {t:'商業空間',d:'咖啡店、診所、辦公室與門市。',l:['品牌與動線整合','法規與消防檢討','分區施工不停業'],ic:'shop'},
+    {t:'局部改造',d:'預算有限時，先處理最需要的地方。',l:['系統櫃與收納','廚房、浴室翻新','軟裝與燈具建議'],ic:'sofa'}],
+  cases:[
+    {id:'c1',t:'光線留白',city:'竹北',size:35,type:'住宅',kind:'新成屋',days:75,budget:'250–300 萬',lay:0,pal:['#efe6da','#c8a98a','#a8573a','#e9dfd1'],feat:1,d:'夫妻與一個孩子的三房。拆掉一面實牆改成玻璃拉門，客廳白天不需要開燈；餐廳旁做一整面收納牆，把雜物集中起來。',hl:['書房改玻璃拉門，採光進入客廳','整面收納牆 4.2 米，含電器櫃','走道縮減 0.6 坪，換到主臥更衣室']},
+    {id:'c2',t:'三代同堂的老公寓',city:'台北大安',size:42,type:'老屋翻新',kind:'40 年公寓',days:120,budget:'420–480 萬',lay:1,pal:['#e8e2d6','#9b7b5b','#5f7140','#d8cfc0'],feat:1,d:'屋齡 40 年，管線與窗框全部老化。全室重拉電線與給排水，廚房移到採光面，長輩房改為無高低差的地坪與加寬門框。',hl:['全室管線更新、增設獨立迴路','長輩房無障礙門檻與扶手','廚房移位，多出一個用餐區']},
+    {id:'c3',t:'巷口咖啡',city:'新竹東區',size:18,type:'商業空間',kind:'店面',days:45,budget:'160–190 萬',lay:2,pal:['#ece3d3','#7b5a3c','#a8573a','#d9c8ae'],feat:1,d:'18 坪的街角店面，吧台放在靠窗處，讓路過的人看得到煮咖啡。座位區分成兩人桌與長桌，平日可接待 26 人。',hl:['吧台臨窗，兼作招牌','分區照明，白天與晚上兩種情境','45 天完工，配合租約起租日']},
+    {id:'c4',t:'小坪數的收納',city:'台中西屯',size:22,type:'住宅',kind:'中古屋',days:60,budget:'150–180 萬',lay:3,pal:['#eef0ea','#b9b0a0','#2f5b7c','#e0ded6'],feat:0,d:'單身屋主的兩房。把其中一房改為開放式書房，床下與架高地板都做成收納，22 坪住起來不擁擠。',hl:['架高地板下 1.8 坪收納','臥榻兼客房，朋友來可以過夜','預算控制在 180 萬內']},
+    {id:'c5',t:'牙醫診所',city:'桃園',size:30,type:'商業空間',kind:'診所',days:90,budget:'380–420 萬',lay:4,pal:['#eef1f0','#a7b7b4','#2f5b7c','#dfe6e4'],feat:0,d:'四張診療椅的牙醫診所。候診區與診間分開動線，消毒室與器械室依法規配置，並預留未來增加第五診的管線。',hl:['醫療動線與病患動線分開','預留第五診的水電與氣體管路','符合衛生局開業檢查']},
+    {id:'c6',t:'退休後的家',city:'台南',size:38,type:'老屋翻新',kind:'30 年透天',days:100,budget:'300–350 萬',lay:0,pal:['#f0e8dc','#8a6a4a','#5f7140','#e3d7c5'],feat:0,d:'夫妻退休後回到老家。一樓改成開放客廳與廚房，主臥移到一樓，二樓保留給回家的孩子。',hl:['主臥移到一樓，減少爬樓梯','外牆與屋頂重新防水','保留原有磨石子地板並翻修']}],
+  news:[
+    {id:'n1',date:dstr(addD(-3)),t:'春節前完工檔期說明',x:'今年春節前可完工的工程檔期剩下 3 組，以局部翻新與 25 坪以下住宅為主。需要在年前入住的屋主，建議 12 月底前完成丈量。'},
+    {id:'n2',date:dstr(addD(-12)),t:'老屋翻新前，先確認這五件事',x:'管線年份、是否有壁癌、窗框狀況、樓板有無裂縫、社區裝修規定。這五項會直接影響工期和預算，丈量時我們會逐項記錄給屋主。'},
+    {id:'n3',date:dstr(addD(-26)),t:'系統櫃板材怎麼選',x:'常見的有塑合板、木心板與實木貼皮。我們通常依空間濕度和承重來建議，浴室與廚房下櫃會避開吸水性高的材質。'}],
+  tst:[
+    {n:'竹北 王先生',c:'光線留白',x:'報價單每一項都寫得很清楚，後來追加項目也會先傳給我們確認，沒有遇到最後才多出一筆錢的情況。'},
+    {n:'大安 陳小姐',c:'三代同堂的老公寓',x:'施工期間我們住在外面，每週都能在網站上看到進度和照片，媽媽也會自己上去看。'},
+    {n:'東區 林老闆',c:'巷口咖啡',x:'跟房東的起租日很趕，團隊把工序重新排過，45 天就讓我們開門營業。'}],
+  faq:[
+    ['丈量要收費嗎？','新竹、台北、台中市區首次丈量免費，其他地區酌收車馬費，簽約後可折抵設計費。'],
+    ['設計費怎麼算？','依坪數計算，每坪 3,000 至 6,000 元，含平面配置、3D 圖與施工圖。工程與設計一起委託時另有優惠。'],
+    ['裝修大概要多久？','新成屋約 60–90 天，老屋翻新約 90–150 天，實際工期會在簽約時寫進合約。'],
+    ['可以分期付款嗎？','工程款依進度分 4 期支付：簽約、水電泥作完成、木作完成、驗收。']],
+  leads:[
+    {id:'L-1201',at:dstr(addD(-1))+' 21:14',name:'黃怡如',phone:'0912-345-678',type:'預約丈量',svc:'住宅設計',size:32,budget:'200–300 萬',area:'竹北',slot:dstr(addD(3))+' 14:00',src:'官網',st:0,note:''},
+    {id:'L-1199',at:dstr(addD(-2))+' 10:02',name:'蔡志明',phone:'0933-222-111',type:'估價詢問',svc:'老屋翻新',size:28,budget:'150–200 萬',area:'新竹市',slot:'',src:'官網',st:1,note:'週六下午方便通話'},
+    {id:'L-1196',at:dstr(addD(-3))+' 15:40',name:'Kelly 咖啡',phone:'0988-765-432',type:'一般聯絡',svc:'商業空間',size:20,budget:'100–150 萬',area:'新竹東區',slot:'',src:'LINE',st:2,note:'已寄報價單 v1'},
+    {id:'L-1190',at:dstr(addD(-6))+' 09:21',name:'周家豪',phone:'0920-111-222',type:'預約丈量',svc:'局部改造',size:18,budget:'50–100 萬',area:'台中西屯',slot:dstr(addD(5))+' 10:00',src:'官網',st:1,note:''},
+    {id:'L-1184',at:dstr(addD(-9))+' 19:55',name:'劉雅婷',phone:'0911-888-777',type:'估價詢問',svc:'住宅設計',size:40,budget:'300 萬以上',area:'台北中山',slot:'',src:'官網',st:3,note:'已簽約，工程編號 PL-2612-02'},
+    {id:'L-1177',at:dstr(addD(-14))+' 13:10',name:'鄭先生',phone:'0955-000-321',type:'一般聯絡',svc:'老屋翻新',size:35,budget:'未定',area:'台南',slot:'',src:'電話',st:4,note:'預算差距大，先暫停'}],
+  projects:[
+    {code:'PL-2611-08',last3:'268',client:'王先生',site:'竹北市 35 坪住宅',start:dstr(addD(-46)),end:dstr(addD(29)),cur:6,log:[[0,-62],[1,-55],[2,-48],[3,-44],[4,-38],[5,-24],[6,-9]],note:'木作天花完成 70%，下週進場做電視牆。'},
+    {code:'PL-2612-02',last3:'777',client:'劉小姐',site:'台北中山 40 坪住宅',start:dstr(addD(-5)),end:dstr(addD(85)),cur:2,log:[[0,-20],[1,-12],[2,-5]],note:'已簽約，拆除預計下週一開始。'},
+    {code:'PL-2610-15',last3:'135',client:'林老闆',site:'新竹東區 18 坪咖啡店',start:dstr(addD(-60)),end:dstr(addD(-15)),cur:9,log:[[0,-80],[1,-72],[2,-62],[3,-60],[4,-55],[5,-48],[6,-38],[7,-28],[8,-20],[9,-15]],note:'已完成驗收交屋。'}],
+  seo:{
+    home:{t:'白楊空間設計｜室內設計・老屋翻新・商業空間',d:'新竹、台北、台中室內設計與老屋翻新。線上預約丈量、裝修費用試算、施工進度查詢。'},
+    cases:{t:'作品案例｜白楊空間設計',d:'住宅、老屋翻新與商業空間的完工案例，附坪數、工期與預算區間。'},
+    services:{t:'服務項目與收費｜白楊空間設計',d:'住宅設計、老屋翻新、商業空間與局部改造，設計費每坪 3,000 元起，可線上試算裝修預算。'},
+    book:{t:'預約免費丈量｜白楊空間設計',d:'線上選擇日期與時段，預約到府丈量。新竹、台北、台中市區首次丈量免費。'}},
+  };
+}
+let S;
+function load(){try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!S||!S.hero){S=seed();save()}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+/* ================= 插圖 ================= */
+function room(lay,p,before){
+  const [wall,wood,acc,floor]=before?['#d9d4cb','#8d8476','#77706a','#bdb5a8']:p;
+  const win=`<rect x="70" y="60" width="150" height="170" fill="${before?'#c9cfd3':'#f8f4ea'}" stroke="${before?'#9a948b':'#fff'}" stroke-width="8"/><path d="M145 60v170M70 145h150" stroke="${before?'#9a948b':'#fff'}" stroke-width="6"/>`;
+  const plant=before?'':`<rect x="590" y="250" width="34" height="44" rx="6" fill="${wood}"/><ellipse cx="607" cy="222" rx="30" ry="40" fill="#6f8a5a"/><ellipse cx="590" cy="236" rx="18" ry="26" fill="#5f7a4a"/>`;
+  const lamp=before?`<rect x="380" y="20" width="40" height="10" fill="#aaa"/>`:`<path d="M400 0v70" stroke="#3a332c" stroke-width="2"/><path d="M372 70h56l-12 26h-32z" fill="${acc}"/>`;
+  const fl=`<rect x="0" y="300" width="800" height="150" fill="${floor}"/>${before?'<path d="M0 340h800M0 390h800" stroke="#a89f92" stroke-width="2"/>':`<path d="M0 300l-60 150M120 300l-40 150M240 300l-20 150M360 300v150M480 300l20 150M600 300l40 150M720 300l60 150" stroke="${wood}" stroke-opacity=".25" stroke-width="2"/>`}`;
+  let f='';
+  if(lay===0)f=before?`<rect x="300" y="230" width="230" height="80" fill="#8b8278"/><rect x="560" y="200" width="110" height="110" fill="#9c9389"/>`
+    :`<rect x="280" y="236" width="260" height="62" rx="14" fill="${acc}"/><rect x="290" y="206" width="240" height="44" rx="14" fill="${acc}" opacity=".85"/><rect x="300" y="296" width="12" height="12" fill="#3a332c"/><rect x="508" y="296" width="12" height="12" fill="#3a332c"/><rect x="330" y="320" width="160" height="40" rx="20" fill="${wood}"/><rect x="300" y="110" width="110" height="74" fill="#fff" stroke="${wood}" stroke-width="6"/><circle cx="355" cy="147" r="20" fill="${acc}" opacity=".5"/><rect x="680" y="0" width="120" height="300" fill="${wood}" opacity=".5"/><path d="M700 40h80M700 110h80M700 180h80M700 250h80" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>`;
+  if(lay===1)f=before?`<rect x="300" y="170" width="380" height="130" fill="#8b8278"/><rect x="300" y="60" width="380" height="70" fill="#9c9389"/>`
+    :`<rect x="300" y="190" width="400" height="110" fill="${wood}"/><rect x="300" y="182" width="400" height="12" fill="#f4efe6"/><rect x="300" y="50" width="400" height="80" fill="${wood}" opacity=".75"/><path d="M400 50v80M500 50v80M600 50v80M400 190v110M500 190v110M600 190v110" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><circle cx="370" cy="160" r="9" fill="${acc}"/><rect x="200" y="320" width="220" height="16" rx="4" fill="${wood}"/><rect x="216" y="336" width="10" height="60" fill="${wood}"/><rect x="394" y="336" width="10" height="60" fill="${wood}"/>`;
+  if(lay===2)f=before?`<rect x="300" y="200" width="300" height="100" fill="#8b8278"/>`
+    :`<rect x="260" y="200" width="320" height="100" fill="${wood}"/><rect x="250" y="190" width="340" height="14" fill="#2f2a24"/><rect x="300" y="160" width="34" height="30" rx="4" fill="#d9d2c4"/><rect x="350" y="150" width="50" height="40" rx="6" fill="${acc}"/><path d="M290 70h40v6h-40zM410 70h40v6h-40zM530 70h40v6h-40z" fill="#2f2a24"/><path d="M310 0v70M430 0v70M550 0v70" stroke="#2f2a24" stroke-width="2"/><circle cx="310" cy="84" r="9" fill="#ffd98a"/><circle cx="430" cy="84" r="9" fill="#ffd98a"/><circle cx="550" cy="84" r="9" fill="#ffd98a"/><rect x="640" y="250" width="16" height="70" fill="#2f2a24"/><rect x="620" y="244" width="56" height="10" rx="5" fill="${acc}"/>`;
+  if(lay===3)f=before?`<rect x="280" y="210" width="300" height="90" fill="#8b8278"/><rect x="600" y="100" width="90" height="200" fill="#9c9389"/>`
+    :`<rect x="260" y="250" width="420" height="50" fill="${wood}"/><path d="M330 250v50M400 250v50M470 250v50M540 250v50M610 250v50" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><rect x="290" y="216" width="200" height="34" rx="10" fill="#f4efe6"/><rect x="300" y="196" width="80" height="28" rx="10" fill="${acc}" opacity=".8"/><rect x="520" y="60" width="160" height="190" fill="${wood}" opacity=".7"/><path d="M520 120h160M520 180h160" stroke="#fff" stroke-opacity=".5" stroke-width="3"/><rect x="540" y="80" width="20" height="38" fill="${acc}"/><rect x="566" y="90" width="16" height="28" fill="#d9d2c4"/>`;
+  if(lay===4)f=before?`<rect x="300" y="220" width="260" height="80" fill="#8b8278"/>`
+    :`<rect x="300" y="226" width="200" height="40" rx="20" fill="${acc}"/><rect x="470" y="180" width="40" height="80" rx="16" fill="${acc}"/><rect x="380" y="266" width="20" height="40" fill="#8c9a98"/><rect x="340" y="300" width="100" height="10" rx="5" fill="#8c9a98"/><path d="M560 120q60 0 60 60" stroke="#8c9a98" stroke-width="8" fill="none"/><circle cx="620" cy="190" r="16" fill="#fff" stroke="#8c9a98" stroke-width="5"/><rect x="250" y="40" width="400" height="20" rx="10" fill="#fff" opacity=".8"/><rect x="660" y="140" width="120" height="160" fill="${wood}" opacity=".45"/>`;
+  return `<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="450" fill="${wall}"/>${before?'<rect x="0" y="0" width="800" height="300" fill="#000" opacity=".04"/><path d="M40 260q30-20 60 0" stroke="#a49a8c" stroke-width="10" fill="none" opacity=".5"/>':''}${win}${fl}${f}${plant}${lamp}${before?'':`<rect x="0" y="292" width="800" height="8" fill="${wood}" opacity=".6"/>`}</svg>`;
+}
+const ICON={home:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',tool:'<path d="M14 4a5 5 0 0 0-5 6l-6 6 3 3 6-6a5 5 0 0 0 6-5l-3 1-2-2z"/>',shop:'<path d="M4 9l2-5h12l2 5M4 9h16v11H4zM9 20v-6h6v6"/>',sofa:'<path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 11h4v4h10v-4h4v7H3zM6 18v2M18 18v2"/>'};
+const ic=k=>`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">${ICON[k]}</svg>`;
+
+/* ================= 前台 ================= */
+const NAV=[['home','首頁'],['services','服務與費用'],['cases','作品案例'],['about','設計流程'],['news','最新消息'],['track','工程進度查詢'],['contact','聯絡我們']];
+let R={page:'home',cf:'全部',est:{size:30,cond:1,lvl:1},bk:null};
+function route(){const h=(location.hash||'#home').slice(1).split('/');R.page=h[0]||'home';R.arg=h[1];render();window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+function setSEO(k){const m=S.seo[k]||S.seo.home;document.title=m.t;let el=document.querySelector('meta[name=description]');el.setAttribute('content',m.d);
+  let j=document.getElementById('ld');if(!j){j=document.createElement('script');j.type='application/ld+json';j.id='ld';document.head.appendChild(j)}
+  j.textContent=JSON.stringify({'@context':'https://schema.org','@type':'HomeAndConstructionBusiness',name:S.settings.name,telephone:S.settings.phone,address:S.settings.addr,openingHours:S.settings.hours})}
+function render(){
+  document.documentElement.dataset.theme=S.settings.theme==='clay'?'':S.settings.theme;
+  const app=document.getElementById('app');
+  if(R.page==='admin'){app.innerHTML=admin();setSEO('home');document.title='後台管理｜'+S.settings.name;if(A.tab==='seo')Object.keys(S.seo).forEach(seoPrev);return}
+  const V={home,services,cases,about,news,track,contact,book}[R.page]||home;
+  setSEO({home:'home',cases:'cases',services:'services',book:'book'}[R.page]||'home');
+  app.innerHTML=`<div class="demo">作品集示範網站・品牌、案例、評價與聯絡資訊皆為虛構</div>${header()}<main>${V()}</main>${footer()}
+  <div class="fab"><a href="#book" style="background:var(--acc)" aria-label="預約丈量">預約</a><a href="javascript:toast('LINE 官方帳號 ${esc(S.settings.line)}（示範）')" style="background:#06c755" aria-label="LINE">LINE</a></div>`;
+  if(R.page==='home'||R.page==='services')bindEst();
+  if(R.page==='track'&&R.arg)doTrack(R.arg);
+}
+function header(){return`<header><div class="wrap hd"><a class="logo" href="#home"><svg width="34" height="34" viewBox="0 0 34 34"><rect width="34" height="34" rx="9" fill="var(--deep)"/><path d="M17 6l7 10h-4l5 8H9l5-8h-4z" fill="#efe5d9"/><rect x="16" y="24" width="2" height="5" fill="#efe5d9"/></svg><span><b>${esc(S.settings.name.slice(0,4))}</b><small>${esc(S.settings.en)}</small></span></a>
+  <nav class="main">${NAV.map(([k,l])=>`<a href="#${k}" class="${R.page===k?'on':''}">${l}</a>`).join('')}</nav>
+  <a class="btn sm" href="#book">預約丈量</a><button class="burger" onclick="document.getElementById('mnav').classList.toggle('on')" aria-label="選單">☰</button></div>
+  <div class="mnav" id="mnav">${NAV.map(([k,l])=>`<a href="#${k}">${l}</a>`).join('')}<a href="#book" style="color:var(--acc);font-weight:700">預約丈量 →</a></div></header>`}
+function footer(){const s=S.settings;return`<footer><div class="wrap"><div class="ft">
+  <div><h4 class="serif" style="font-size:20px">${esc(s.name)}</h4><p>${esc(s.addr)}</p><p>${esc(s.hours)}</p></div>
+  <div><h4>聯絡</h4><p>電話 ${esc(s.phone)}</p><p>LINE ${esc(s.line)}</p><p>${esc(s.email)}</p></div>
+  <div><h4>服務</h4>${S.services.map(x=>`<a href="#services">${esc(x.t)}</a>`).join('')}</div>
+  <div><h4>網站</h4><a href="#cases">作品案例</a><a href="#track">工程進度查詢</a><a href="#book">預約丈量</a><a href="#admin">後台管理（示範）</a></div></div>
+  <div class="cp">© ${new Date().getFullYear()} ${esc(s.name)}（虛構品牌，作品集展示用）</div></div></footer>`}
+function caseCard(c){return`<button class="case" onclick="openCase('${c.id}')"><div class="im">${room(c.lay,c.pal)}</div><div class="ct"><span class="tg">${c.type}</span><span class="tg" style="background:transparent;color:var(--mut);padding:0">${c.city}・${c.size} 坪</span><h3 style="margin-top:8px">${esc(c.t)}</h3><div class="meta">工期 ${c.days} 天・預算 ${c.budget}</div></div></button>`}
+function estBox(){const e=R.est;return`<div class="est"><h3 class="serif" style="color:#fff;font-size:22px">裝修預算試算</h3>
+  <label>室內坪數：<b id="es" style="color:#fff">${e.size}</b> 坪</label><input type="range" min="10" max="80" value="${e.size}" id="esr">
+  <label>屋況</label><div class="seg" data-k="cond">${['新成屋','中古屋','30 年以上老屋'].map((x,i)=>`<button class="${e.cond===i?'on':''}" data-v="${i}">${x}</button>`).join('')}</div>
+  <label>裝修程度</label><div class="seg" data-k="lvl">${['基本','標準','精緻'].map((x,i)=>`<button class="${e.lvl===i?'on':''}" data-v="${i}">${x}</button>`).join('')}</div>
+  <div class="res" id="eres"></div></div>`}
+function estCalc(){const e=R.est;const base=[[3.5,5],[5,7.5],[7.5,11]][e.lvl];const k=[0.9,1.1,1.35][e.cond];const lo=e.size*base[0]*k,hi=e.size*base[1]*k;const fee=[e.size*3000,e.size*6000];
+  return`<b>${Math.round(lo)}–${Math.round(hi)} 萬</b><span style="font-size:14px;color:#cfc6b8">工程費估算・另計設計費 ${money(fee[0])}–${money(fee[1])}</span><div style="font-size:12.5px;color:#a39a8c;margin-top:6px">依過去完工案件的每坪單價推算，實際金額以丈量後的報價單為準。</div><a class="btn" href="#book" style="margin-top:14px">用這個預算預約丈量</a>`}
+function bindEst(){const r=document.getElementById('esr');if(!r)return;const up=()=>{document.getElementById('es').textContent=R.est.size;document.getElementById('eres').innerHTML=estCalc()};
+  r.oninput=()=>{R.est.size=+r.value;up()};document.querySelectorAll('.est .seg button').forEach(b=>b.onclick=()=>{R.est[b.parentNode.dataset.k]=+b.dataset.v;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));up()});up()}
+function home(){const h=S.hero,feat=S.cases.filter(c=>c.feat).slice(0,3);
+ return`<section class="hero"><div class="wrap"><div class="hero-g"><div><div class="eyebrow">${esc(h.eyebrow)}</div><h1>${esc(h.title).replace(/\n/g,'<br>')}</h1><p class="lead">${esc(h.lead)}</p>
+  <div class="cta"><a class="btn" href="#book">預約免費丈量</a><a class="btn line" href="#cases">看作品案例</a></div></div>
+  <div class="hero-art"><div class="frame">${room(0,S.cases[0].pal)}</div><div class="chip"><b>${S.stats[2][0]}</b>${esc(S.stats[2][1])}</div></div></div>
+  <div class="stats">${S.stats.map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('')}</div></div></section>
+ <section style="padding-top:20px"><div class="wrap"><div class="sh"><div><div class="eyebrow">SERVICES</div><h2>服務項目</h2></div><a class="more" href="#services">收費方式 →</a></div>
+  <div class="svc">${S.services.map(s=>`<div class="c"><div class="ic">${ic(s.ic)}</div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div></section>
+ <section style="background:var(--paper)"><div class="wrap"><div class="sh"><div><div class="eyebrow">PROJECTS</div><h2>近期完工案例</h2><p>每個案例都列出坪數、工期和預算區間，點進去可以拖曳比較施工前後。</p></div><a class="more" href="#cases">全部案例 →</a></div>
+  <div class="cases">${feat.map(caseCard).join('')}</div></div></section>
+ <section><div class="wrap"><div class="sh"><div><div class="eyebrow">PROCESS</div><h2>從丈量到交屋</h2></div><a class="more" href="#about">流程細節 →</a></div>${procHTML()}</div></section>
+ <section style="padding-top:0"><div class="wrap"><div class="band"><div><div class="eyebrow" style="color:#e7c2a8">ESTIMATE</div><h2 style="margin-top:8px">先算一下，大概需要多少預算</h2><p>輸入坪數和屋況，用我們過去完工案件的單價推算工程費區間。想要更準確的數字，預約丈量後會提供逐項報價單。</p></div>${estBox()}</div></div></section>
+ <section style="background:var(--paper)"><div class="wrap"><div class="sh"><div><div class="eyebrow">REVIEWS</div><h2>屋主怎麼說</h2><p>以下為示範內容。</p></div></div>
+  <div class="tst">${S.tst.map(t=>`<div><p>「${esc(t.x)}」</p><small>${esc(t.n)}・${esc(t.c)}</small></div>`).join('')}</div></div></section>
+ <section><div class="wrap"><div class="sh"><div><div class="eyebrow">NEWS</div><h2>最新消息</h2></div><a class="more" href="#news">全部消息 →</a></div><div class="news">${S.news.slice(0,3).map(newsCard).join('')}</div></div></section>
+ <section style="padding-top:0"><div class="wrap" style="max-width:860px"><div class="sh"><div><div class="eyebrow">FAQ</div><h2>常見問題</h2></div></div><div class="faq">${S.faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</div></div></section>`}
+function procHTML(){return`<div class="proc"><div><b>預約丈量</b><span>到府量尺寸、拍照、記錄屋況</span></div><div><b>平面提案</b><span>7 天內提出 2 種配置</span></div><div><b>3D 與報價</b><span>逐項列出材料與工法</span></div><div><b>簽約施工</b><span>工期寫進合約</span></div><div><b>每週回報</b><span>網站上查進度與照片</span></div><div><b>驗收交屋</b><span>一年內免費保固</span></div></div>`}
+function newsCard(n){return`<button class="nw" onclick="openNews('${n.id}')"><time>${n.date}</time><h3>${esc(n.t)}</h3><p>${esc(n.x.slice(0,48))}…</p></button>`}
+function services(){return`<div class="ph"><div class="wrap"><div class="eyebrow">SERVICES & FEES</div><h1>服務與費用</h1><p>四種服務都從丈量開始。設計費依坪數計算，工程費依丈量後的逐項報價單為準。</p></div></div>
+ <section style="padding-top:30px"><div class="wrap"><div class="svc">${S.services.map(s=>`<div class="c"><div class="ic">${ic(s.ic)}</div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>
+ <div class="card" style="margin-top:30px"><h3 style="font-size:22px;margin-bottom:12px">收費方式</h3><div class="tw"><table style="min-width:520px"><tr><th>項目</th><th>計算方式</th><th>內容</th></tr>
+ <tr><td><b>丈量</b></td><td>市區首次免費</td><td>到府丈量、屋況紀錄、初步需求訪談</td></tr><tr><td><b>設計費</b></td><td>每坪 3,000–6,000 元</td><td>平面配置、3D 圖、施工圖、材料表</td></tr><tr><td><b>工程費</b></td><td>依逐項報價單</td><td>拆除、水電、泥作、木作、油漆、系統櫃</td></tr><tr><td><b>付款</b></td><td>工程款分 4 期</td><td>簽約、水電泥作完成、木作完成、驗收</td></tr></table></div></div></div></section>
+ <section style="padding-top:0"><div class="wrap"><div class="band"><div><h2>裝修預算試算</h2><p>依過去完工案件的每坪單價推算，數字只是區間，實際以丈量後報價為準。</p></div>${estBox()}</div></div></section>`}
+function cases(){const types=['全部','住宅','老屋翻新','商業空間'];const L=S.cases.filter(c=>R.cf==='全部'||c.type===R.cf);
+ return`<div class="ph"><div class="wrap"><div class="eyebrow">PROJECTS</div><h1>作品案例</h1><p>點開案例可以拖曳比較施工前後，並看到坪數、工期、預算區間和這個案子處理的重點。</p></div></div>
+ <section style="padding-top:30px"><div class="wrap"><div class="filters">${types.map(t=>`<button class="fchip ${R.cf===t?'on':''}" onclick="R.cf='${t}';render()">${t}（${t==='全部'?S.cases.length:S.cases.filter(c=>c.type===t).length}）</button>`).join('')}</div><div class="cases">${L.map(caseCard).join('')}</div></div></section>`}
+function openCase(id){const c=S.cases.find(x=>x.id===id);
+ openM(`<button class="x" onclick="closeM()">×</button><div class="ba" id="ba"><div>${room(c.lay,c.pal,1)}</div><div class="after">${room(c.lay,c.pal)}</div><span class="lb" style="left:14px">施工前</span><span class="lb" style="right:14px">完工後</span><div class="handle"></div><input type="range" min="0" max="100" value="50" aria-label="拖曳比較施工前後" oninput="document.getElementById('ba').style.setProperty('--p',this.value+'%')"></div>
+ <div class="mb"><span class="tg">${c.type}</span><h2 style="font-size:30px;margin-top:10px">${esc(c.t)}</h2><div class="kv"><div><small>地點</small><b>${c.city}</b></div><div><small>坪數</small><b>${c.size} 坪・${c.kind}</b></div><div><small>工期</small><b>${c.days} 天</b></div><div><small>預算區間</small><b>${c.budget}</b></div></div>
+ <p style="color:var(--mut)">${esc(c.d)}</p><h3 style="font-size:18px;margin:18px 0 8px">這個案子處理的重點</h3><ul style="margin:0;padding-left:20px">${c.hl.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#book" onclick="closeM()">預約丈量，討論類似的規劃</a></div></div>`)}
+function about(){return`<div class="ph"><div class="wrap"><div class="eyebrow">PROCESS</div><h1>設計流程</h1><p>每一個階段要做什麼、要花多久、屋主需要決定什麼，簽約前就會說清楚。</p></div></div>
+ <section style="padding-top:30px"><div class="wrap">${procHTML()}
+ <div class="svc" style="margin-top:50px;grid-template-columns:repeat(3,1fr)">${[['報價逐項列出','每一項都寫材料、尺寸、單價和數量，追加項目先確認才施工。'],['工期寫進合約','依工程規模訂出交屋日，延誤依合約條款處理。'],['每週更新進度','用工程編號就能上網查目前做到哪一個工序。']].map(x=>`<div class="c"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div></div></section>`}
+function news(){if(R.arg){const n=S.news.find(x=>x.id===R.arg);if(n)return`<div class="ph"><div class="wrap" style="max-width:820px"><a class="more" href="#news">← 最新消息</a><h1 style="margin-top:16px">${esc(n.t)}</h1><p>${n.date}</p></div></div><section style="padding-top:20px"><div class="wrap" style="max-width:820px;font-size:17px"><p>${esc(n.x)}</p><a class="btn" href="#book" style="margin-top:20px">預約丈量</a></div></section>`}
+ return`<div class="ph"><div class="wrap"><div class="eyebrow">NEWS</div><h1>最新消息</h1></div></div><section style="padding-top:30px"><div class="wrap"><div class="news">${S.news.map(newsCard).join('')}</div></div></section>`}
+function openNews(id){location.hash='#news/'+id}
+function contact(){const s=S.settings;return`<div class="ph"><div class="wrap"><div class="eyebrow">CONTACT</div><h1>聯絡我們</h1><p>填寫表單後，我們會在 48 小時內回電。想直接約時間，可以用<a href="#book" style="color:var(--acc)">線上預約丈量</a>。</p></div></div>
+ <section style="padding-top:30px"><div class="wrap two"><div class="card"><form class="fm" id="cf" onsubmit="return sendContact(event)" novalidate>
+  <label>姓名<input id="c_name" autocomplete="name"></label><label>手機<input id="c_phone" inputmode="tel" placeholder="09xx-xxx-xxx"></label>
+  <label>需求類型<select id="c_svc">${S.services.map(x=>`<option>${x.t}</option>`).join('')}</select></label><label>預算<select id="c_budget"><option>50 萬以下</option><option>50–100 萬</option><option>100–200 萬</option><option selected>200–300 萬</option><option>300 萬以上</option><option>未定</option></select></label>
+  <label class="w">想諮詢的內容<textarea id="c_msg" placeholder="例如：竹北 30 坪新成屋，三房兩廳，想把一房改成書房"></textarea></label>
+  <label class="w" style="flex-direction:row;align-items:center;gap:8px;font-weight:400"><input type="checkbox" id="c_ok" style="width:18px;height:18px"> 我同意貴公司使用以上資料與我聯繫</label>
+  <div class="w"><button class="btn" type="submit">送出諮詢</button></div></form></div>
+  <div class="side card"><h3>${esc(s.name)}</h3><div class="row"><span>電話</span><span>${esc(s.phone)}</span></div><div class="row"><span>LINE</span><span>${esc(s.line)}</span></div><div class="row"><span>Email</span><span>${esc(s.email)}</span></div><div class="row"><span>地址</span><span>${esc(s.addr)}</span></div><div class="row"><span>營業時間</span><span>${esc(s.hours)}</span></div>
+  <div class="map"><svg viewBox="0 0 400 220"><rect width="400" height="220" fill="#ece6dc"/><path d="M0 70h400M0 160h400M120 0v220M290 0v220" stroke="#fff" stroke-width="14"/><path d="M0 115h400" stroke="#fff" stroke-width="6"/><rect x="140" y="85" width="40" height="20" fill="#d8cfc0"/><rect x="200" y="130" width="70" height="22" fill="#d8cfc0"/><circle cx="205" cy="102" r="12" fill="var(--acc)"/><path d="M205 120l-8-12h16z" fill="var(--acc)"/><text x="222" y="98" font-size="12" fill="#5a5048">白楊空間設計</text></svg></div><small style="color:var(--mut)">正式版可嵌入 Google 地圖</small></div></div></section>`}
+function sendContact(e){e.preventDefault();const g=id=>document.getElementById(id);let bad=0;
+ [['c_name',v=>v.length>=2],['c_phone',v=>/^09\d{2}-?\d{3}-?\d{3}$/.test(v)]].forEach(([id,f])=>{const ok=f(g(id).value.trim());g(id).classList.toggle('err',!ok);if(!ok)bad++});
+ if(bad){toast('請確認姓名與手機格式（09xx-xxx-xxx）');return false}if(!g('c_ok').checked){toast('請勾選同意聯繫');return false}
+ const L=newLead({name:g('c_name').value.trim(),phone:g('c_phone').value.trim(),type:'一般聯絡',svc:g('c_svc').value,budget:g('c_budget').value,note:g('c_msg').value.trim()});
+ openM(`<button class="x" onclick="closeM()">×</button><div class="mb" style="text-align:center;padding:50px 30px"><h2 style="font-size:28px">已收到你的諮詢</h2><p style="color:var(--mut)">案件編號 <b style="color:var(--ink)">${L.id}</b>，我們會在 48 小時內回電。</p><a class="btn" href="#cases" onclick="closeM()">先看看作品案例</a></div>`);g('cf').reset();return false}
+function newLead(o){const n=Math.max(...S.leads.map(l=>+l.id.slice(2)))+1;const d=new Date();const L={id:'L-'+n,at:dstr(d)+' '+pad(d.getHours())+':'+pad(d.getMinutes()),src:'官網',st:0,size:'',area:'',slot:'',budget:'',note:'',...o};S.leads.unshift(L);save();return L}
+/* 預約 */
+function bkInit(){R.bk={step:0,svc:'住宅設計',kind:'新成屋',size:30,date:null,slot:null,name:'',phone:'',area:'',budget:'200–300 萬',note:''}}
+function taken(){const t={};S.leads.forEach(l=>{if(l.slot)t[l.slot]=1});return t}
+function book(){if(!R.bk)bkInit();const b=R.bk;const st=['需求','日期時段','聯絡資料','完成'];let body='';
+ if(b.step===0)body=`<h3 style="font-size:22px;margin-bottom:14px">要做哪一種裝修？</h3><div class="opts">${S.services.map(s=>`<button class="opt ${b.svc===s.t?'on':''}" onclick="R.bk.svc='${s.t}';render()"><b>${s.t}</b><small>${esc(s.d)}</small></button>`).join('')}</div>
+  <div class="fm" style="margin-top:20px"><label>房屋狀況<select onchange="R.bk.kind=this.value">${['新成屋','預售屋','中古屋','30 年以上老屋','店面／辦公室'].map(x=>`<option ${x===b.kind?'selected':''}>${x}</option>`).join('')}</select></label><label>室內坪數<input type="number" min="5" max="300" value="${b.size}" onchange="R.bk.size=+this.value"></label></div>`;
+ if(b.step===1){const days=[];for(let i=1;i<=28;i++)days.push(addD(i));const first=days[0].getDay();const tk=taken();
+  body=`<h3 style="font-size:22px;margin-bottom:6px">選擇丈量日期</h3><p style="color:var(--mut);margin:0 0 14px;font-size:14px">週日公休；灰色時段已有人預約。</p><div class="cal">${[...W].map(w=>`<div class="h">${w}</div>`).join('')}${'<div></div>'.repeat(first)}${days.map(d=>{const v=dstr(d);return`<button ${d.getDay()===0?'disabled':''} class="${b.date===v?'on':''}" onclick="R.bk.date='${v}';R.bk.slot=null;render()">${d.getDate()}</button>`}).join('')}</div>
+  ${b.date?`<div style="margin-top:18px;font-weight:700">${b.date.slice(5).replace('-','/')}（週${W[new Date(b.date).getDay()]}）可預約時段</div><div class="slots">${['10:00','14:00','16:30'].map(t=>{const k=b.date+' '+t;return`<button ${tk[k]?'disabled':''} class="${b.slot===t?'on':''}" onclick="R.bk.slot='${t}';render()">${t}</button>`}).join('')}</div>`:''}`}
+ if(b.step===2)body=`<h3 style="font-size:22px;margin-bottom:14px">聯絡資料</h3><form class="fm" onsubmit="return false"><label>姓名<input id="b_name" value="${esc(b.name)}"></label><label>手機<input id="b_phone" inputmode="tel" value="${esc(b.phone)}" placeholder="09xx-xxx-xxx"></label>
+  <label>丈量地址（區域即可）<input id="b_area" value="${esc(b.area)}" placeholder="例：竹北市光明六路"></label><label>預算<select id="b_budget">${['50 萬以下','50–100 萬','100–200 萬','200–300 萬','300 萬以上','未定'].map(x=>`<option ${x===b.budget?'selected':''}>${x}</option>`).join('')}</select></label>
+  <label class="w">補充說明<textarea id="b_note" placeholder="例：想把和室打掉，或附上平面圖連結">${esc(b.note)}</textarea></label></form>`;
+ if(b.step===3)body=`<div style="text-align:center;padding:20px 0"><div style="width:76px;height:76px;border-radius:50%;background:var(--ok);display:grid;place-items:center;margin:0 auto 16px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></div><h3 style="font-size:26px">預約完成</h3><p style="color:var(--mut)">預約編號 <b style="color:var(--ink)">${b.id}</b><br>${b.date}（週${W[new Date(b.date).getDay()]}）${b.slot}・${esc(b.area)}<br>設計師會在前一天以電話確認。</p><a class="btn line" href="#home" onclick="bkInit()">回首頁</a></div>`;
+ const can=b.step===0||(b.step===1&&b.date&&b.slot)||b.step===2;
+ return`<div class="ph"><div class="wrap"><div class="eyebrow">BOOKING</div><h1>預約免費丈量</h1><p>選好日期和時段，設計師會到現場丈量並了解需求。新竹、台北、台中市區首次丈量免費。</p></div></div>
+ <section style="padding-top:30px"><div class="wrap two"><div class="card"><div class="steps">${st.map((s,i)=>`<div class="${i<=b.step?'on':''}">${i+1}. ${s}</div>`).join('')}</div>${body}
+ ${b.step<3?`<div style="display:flex;justify-content:space-between;margin-top:26px">${b.step?`<button class="btn line" onclick="bkBack()">上一步</button>`:'<span></span>'}<button class="btn" ${can?'':'disabled style="opacity:.4"'} onclick="bkNext()">${b.step===2?'確認預約':'下一步'}</button></div>`:''}</div>
+ <div class="side card"><h3>預約內容</h3><div class="row"><span>服務</span><span>${b.svc}</span></div><div class="row"><span>房屋</span><span>${b.kind}・${b.size} 坪</span></div><div class="row"><span>日期</span><span>${b.date?b.date+' '+(b.slot||''):'尚未選擇'}</span></div>
+ <div class="row"><span>丈量費</span><span>市區首次免費</span></div><p style="font-size:14px;color:var(--mut);margin-top:14px">丈量約 60–90 分鐘，請準備房屋權狀或平面圖（沒有也可以）。</p></div></div></section>`}
+function bkBack(){R.bk.step--;render()}
+function bkNext(){const b=R.bk;if(b.step===2){const g=id=>document.getElementById(id);b.name=g('b_name').value.trim();b.phone=g('b_phone').value.trim();b.area=g('b_area').value.trim();b.budget=g('b_budget').value;b.note=g('b_note').value.trim();
+  let bad=0;[['b_name',b.name.length>=2],['b_phone',/^09\d{2}-?\d{3}-?\d{3}$/.test(b.phone)],['b_area',b.area.length>=2]].forEach(([id,ok])=>{g(id).classList.toggle('err',!ok);if(!ok)bad++});
+  if(bad){toast('請確認標紅的欄位');return}
+  const L=newLead({name:b.name,phone:b.phone,type:'預約丈量',svc:b.svc,size:b.size,area:b.area,budget:b.budget,slot:b.date+' '+b.slot,note:[b.kind,b.note].filter(Boolean).join('；')});b.id=L.id}
+ b.step++;render();window.scrollTo(0,0)}
+/* 進度查詢 */
+function track(){return`<div class="ph"><div class="wrap"><div class="eyebrow">PROGRESS</div><h1>工程進度查詢</h1><p>輸入合約上的工程編號和手機末三碼，就能看到目前做到哪一個工序。</p></div></div>
+ <section style="padding-top:30px"><div class="wrap two"><div class="card"><form class="fm" onsubmit="return trackGo(event)"><label>工程編號<input id="t_code" placeholder="例：PL-2611-08" value="${esc(R.arg?R.arg.split('_')[0]:'')}"></label><label>手機末三碼<input id="t_l3" maxlength="3" inputmode="numeric" placeholder="例：268" value="${esc(R.arg?R.arg.split('_')[1]:'')}"></label><div class="w"><button class="btn">查詢進度</button></div></form>
+ <div id="tres" style="margin-top:24px"></div></div><div class="side card"><h3>示範用工程</h3><p style="font-size:14px;color:var(--mut)">點選直接帶入查詢：</p>${S.projects.map(p=>`<div class="row" style="cursor:pointer" onclick="location.hash='#track/${p.code}_${p.last3}'"><span>${p.code}</span><span>${esc(p.site)}・末三碼 ${p.last3}</span></div>`).join('')}</div></div></section>`}
+function trackGo(e){e.preventDefault();location.hash=`#track/${document.getElementById('t_code').value.trim().toUpperCase()}_${document.getElementById('t_l3').value.trim()}`;return false}
+function doTrack(arg){const[code,l3]=arg.split('_');const p=S.projects.find(x=>x.code===code);const el=document.getElementById('tres');
+ if(!p||p.last3!==l3){el.innerHTML=`<div style="background:#fde8e1;color:#b2432a;padding:14px 16px;border-radius:12px">查不到這筆工程，請確認編號與手機末三碼。</div>`;return}
+ const pct=Math.round((p.cur+1)/STAGES.length*100);const logd={};p.log.forEach(([i,d])=>logd[i]=dstr(addD(d)));
+ el.innerHTML=`<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><b style="font-size:19px">${esc(p.site)}</b><span style="color:var(--mut)">${p.code}・${esc(p.client)}</span></div>
+ <div class="prog"><i style="width:${pct}%"></i></div><div style="display:flex;justify-content:space-between;font-size:14px;color:var(--mut)"><span>目前：<b style="color:var(--ink)">${STAGES[p.cur]}</b>（${pct}%）</span><span>預計交屋 ${p.end}</span></div>
+ <div style="background:var(--soft);border-radius:12px;padding:12px 14px;margin:16px 0;font-size:15px">最新回報：${esc(p.note)}</div>
+ <div class="tl">${STAGES.map((s,i)=>`<div class="st ${i<p.cur?'done':i===p.cur?'cur':''}"><div class="dot"></div><div><b>${s}</b>${i===p.cur?'<small>進行中</small>':i<p.cur?'<small>已完成</small>':'<small>尚未開始</small>'}</div><small>${logd[i]||''}</small></div>`).join('')}</div>`}
+
+/* ================= 後台 ================= */
+const AT=[['dash','總覽','▦'],['leads','詢問與預約','✉'],['projects','工程進度','⚒'],['content','首頁內容','✎'],['cases','案例管理','▣'],['news','最新消息','☰'],['seo','SEO 設定','⌕'],['site','網站設定','⚙']];
+let A={tab:'dash',lf:'all'};
+function admin(){const nNew=S.leads.filter(l=>l.st===0).length;const tabs=AT.map(([k,l,i])=>[k,l,i,k==='leads'?nNew:0]);
+ return`<div class="admbar">${tabs.map(([k,l])=>`<button class="${A.tab===k?'on':''}" onclick="A.tab='${k}';render();scrollTo(0,0)">${l}</button>`).join('')}<button onclick="location.hash='#home'">← 前台</button></div>
+ <div class="adm"><aside><div class="lg">${esc(S.settings.name)}<small>網站後台（示範）</small></div>${tabs.map(([k,l,i,c])=>`<button class="${A.tab===k?'on':''}" onclick="A.tab='${k}';render();scrollTo(0,0)"><span style="width:18px;text-align:center">${i}</span>${l}${c?`<span class="cnt">${c}</span>`:''}</button>`).join('')}
+ <button style="margin-top:20px;color:#a39a8c" onclick="location.hash='#home'">← 回到前台</button><button style="color:#a39a8c;font-size:13px" onclick="if(confirm('重設為示範資料？')){S=seed();save();render();toast('已重設')}">↺ 重設示範資料</button></aside>
+ <main>${({dash:aDash,leads:aLeads,projects:aProj,content:aContent,cases:aCases,news:aNews,seo:aSeo,site:aSite})[A.tab]()}</main></div>`}
+function atop(t,a=''){return`<div class="top"><h1>${t}</h1><span class="sp"></span>${a}</div>`}
+function aDash(){const m=dstr(new Date()).slice(0,7);const month=S.leads.filter(l=>l.at.startsWith(m)).length;const bk=S.leads.filter(l=>l.type==='預約丈量'&&l.slot&&l.slot>=dstr(new Date())).sort((a,b)=>a.slot<b.slot?-1:1);
+ return atop('總覽',`<a class="btn sm" href="#home" target="_self">查看網站</a>`)+`<div class="kp"><div><small>本月詢問</small><b>${month}</b></div><div><small>待回覆</small><b style="color:#b2432a">${S.leads.filter(l=>l.st===0).length}</b></div><div><small>即將丈量</small><b>${bk.length}</b></div><div><small>施工中工程</small><b>${S.projects.filter(p=>p.cur<9).length}</b></div></div>
+ <div class="pn"><h3>即將到來的丈量</h3>${bk.length?bk.map(l=>`<div style="display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)"><b style="width:150px">${l.slot}</b><span>${esc(l.name)}・${esc(l.area)}・${l.svc} ${l.size?l.size+' 坪':''}</span></div>`).join(''):'<p style="color:var(--mut)">沒有預約</p>'}</div>
+ <div class="pn"><h3>最新詢問 <button class="btn sm ghost" style="margin-left:auto" onclick="A.tab='leads';render()">全部</button></h3>${leadTable(S.leads.slice(0,5))}</div>
+ <div class="pn"><h3>詢問來源與成交</h3><div style="display:flex;gap:30px;flex-wrap:wrap">${['官網','LINE','電話'].map(s=>{const n=S.leads.filter(l=>l.src===s).length;return`<div><small style="color:var(--mut)">${s}</small><div style="font-size:22px;font-weight:700">${n} 筆</div></div>`}).join('')}<div><small style="color:var(--mut)">成交率</small><div style="font-size:22px;font-weight:700">${Math.round(S.leads.filter(l=>l.st===3).length/S.leads.length*100)}%</div></div></div></div>`}
+function leadTable(L){return`<div class="tw"><table><tr><th>編號</th><th>時間</th><th>類型</th><th>姓名／電話</th><th>需求</th><th>丈量時段</th><th>狀態</th><th></th></tr>${L.map(l=>`<tr><td>${l.id}</td><td style="white-space:nowrap">${l.at}</td><td>${l.type}<br><small style="color:var(--mut)">${l.src}</small></td><td><b>${esc(l.name)}</b><br><small>${esc(l.phone)}</small></td><td>${l.svc}${l.size?`・${l.size} 坪`:''}<br><small style="color:var(--mut)">${esc(l.area||'')} ${esc(l.budget||'')}</small></td><td style="white-space:nowrap">${l.slot||'—'}</td><td><span class="s s${l.st}">${LSTAT[l.st]}</span></td><td><button class="btn sm ghost" onclick="leadEdit('${l.id}')">處理</button></td></tr>`).join('')||'<tr><td colspan="8" style="color:var(--mut)">沒有資料</td></tr>'}</table></div>`}
+function aLeads(){const f=A.lf;const L=S.leads.filter(l=>f==='all'||(f==='bk'?l.type==='預約丈量':String(l.st)===f));
+ return atop('詢問與預約',`<button class="btn sm ghost" onclick="exportLeads()">匯出 CSV</button>`)+`<div class="mini" style="margin-bottom:14px">${[['all','全部'],['bk','預約丈量'],...LSTAT.map((s,i)=>[String(i),s])].map(([k,l])=>`<button class="btn sm ${A.lf===k?'dark':'ghost'}" onclick="A.lf='${k}';render()">${l}</button>`).join('')}</div><div class="pn">${leadTable(L)}</div>
+ <p style="font-size:13px;color:var(--mut)">官網的聯絡表單與預約都會進到這裡；正式版可同時寄 Email 或 LINE 通知給負責的設計師。</p>`}
+function leadEdit(id){const l=S.leads.find(x=>x.id===id);openM(`<button class="x" onclick="closeM()">×</button><div class="mb"><h2 style="font-size:24px">${l.id}｜${esc(l.name)}</h2><p style="color:var(--mut)">${l.type}・${l.svc}・${esc(l.phone)}${l.slot?'・丈量 '+l.slot:''}</p>
+ <div class="fm" style="margin-top:14px"><label>狀態<select id="le_st">${LSTAT.map((s,i)=>`<option value="${i}" ${l.st===i?'selected':''}>${s}</option>`).join('')}</select></label><label>來源<select id="le_src">${['官網','LINE','電話','介紹'].map(s=>`<option ${l.src===s?'selected':''}>${s}</option>`).join('')}</select></label><label class="w">處理紀錄<textarea id="le_note">${esc(l.note)}</textarea></label></div>
+ <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:16px"><button class="btn line" onclick="closeM()">取消</button><button class="btn" onclick="leadSave('${id}')">儲存</button></div></div>`)}
+function leadSave(id){const l=S.leads.find(x=>x.id===id);l.st=+document.getElementById('le_st').value;l.src=document.getElementById('le_src').value;l.note=document.getElementById('le_note').value;save();closeM();toast('已更新 '+id);render()}
+function exportLeads(){const ks=['id','at','type','src','name','phone','svc','size','area','budget','slot','note'];const hd=['編號','時間','類型','來源','姓名','電話','服務','坪數','地區','預算','丈量時段','備註'];
+ const csv='﻿'+[hd.join(','),...S.leads.map(l=>ks.map(k=>`"${String(l[k]??'').replace(/"/g,'""')}"`).join(',')+','+LSTAT[l.st])].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='詢問名單.csv';a.click();toast('已匯出 詢問名單.csv')}
+function aProj(){return atop('工程進度','')+`<p style="color:var(--mut);margin-top:-8px">在這裡更新工序，屋主在前台「工程進度查詢」輸入編號就會看到。</p>${S.projects.map((p,pi)=>`<div class="pn"><h3>${p.code}・${esc(p.site)} <small style="font-weight:400;color:var(--mut)">${esc(p.client)}・末三碼 ${p.last3}</small><a class="btn sm ghost" style="margin-left:auto" href="#track/${p.code}_${p.last3}">前台預覽</a></h3>
+ <div class="mini">${STAGES.map((s,i)=>`<button class="btn sm ${i<=p.cur?'':'ghost'}" style="${i<p.cur?'background:var(--ok)':''}" onclick="setStage(${pi},${i})">${s}</button>`).join('')}</div>
+ <div class="fm" style="margin-top:12px;grid-template-columns:1fr auto"><input id="pn${pi}" value="${esc(p.note)}"><button class="btn sm" onclick="S.projects[${pi}].note=document.getElementById('pn${pi}').value;save();toast('已更新回報')">更新回報</button></div></div>`).join('')}`}
+function setStage(pi,i){const p=S.projects[pi];p.cur=i;p.log=p.log.filter(x=>x[0]<=i);if(!p.log.some(x=>x[0]===i))p.log.push([i,0]);save();toast(`${p.code} 更新為「${STAGES[i]}」`);render()}
+function aContent(){const h=S.hero;return atop('首頁內容',`<a class="btn sm ghost" href="#home">預覽首頁</a>`)+`<div class="pn"><h3>首頁主視覺</h3><div class="fm"><label class="w">小標<input id="h_e" value="${esc(h.eyebrow)}"></label><label class="w">主標題（換行請按 Enter）<textarea id="h_t" style="min-height:70px">${esc(h.title)}</textarea></label><label class="w">說明文字<textarea id="h_l">${esc(h.lead)}</textarea></label></div></div>
+ <div class="pn"><h3>數字區塊</h3><div class="fm" style="grid-template-columns:repeat(4,1fr)">${S.stats.map((s,i)=>`<label>數字<input id="st_v${i}" value="${esc(s[0])}"><input id="st_l${i}" value="${esc(s[1])}" style="margin-top:6px"></label>`).join('')}</div></div>
+ <div class="pn"><h3>常見問題</h3>${S.faq.map((f,i)=>`<div class="fm" style="margin-bottom:10px"><label>問題<input id="fq${i}" value="${esc(f[0])}"></label><label>回答<input id="fa${i}" value="${esc(f[1])}"></label></div>`).join('')}</div>
+ <button class="btn" onclick="saveContent()">儲存並發布</button>`}
+function saveContent(){const g=id=>document.getElementById(id).value;S.hero={eyebrow:g('h_e'),title:g('h_t'),lead:g('h_l')};S.stats=S.stats.map((s,i)=>[g('st_v'+i),g('st_l'+i)]);S.faq=S.faq.map((f,i)=>[g('fq'+i),g('fa'+i)]);save();toast('已發布，首頁內容已更新')}
+function aCases(){return atop('案例管理','')+`<div class="pn"><div class="tw"><table><tr><th>案例</th><th>類型</th><th>坪數</th><th>工期</th><th>預算</th><th>首頁精選</th></tr>${S.cases.map((c,i)=>`<tr><td><b>${esc(c.t)}</b><br><small style="color:var(--mut)">${c.city}</small></td><td>${c.type}</td><td>${c.size}</td><td>${c.days} 天</td><td>${c.budget}</td><td><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" ${c.feat?'checked':''} onchange="S.cases[${i}].feat=this.checked?1:0;save();toast('首頁精選已更新')"> 顯示</label></td></tr>`).join('')}</table></div></div><p style="font-size:13px;color:var(--mut)">正式版可上傳照片、新增案例並調整排序。</p>`}
+function aNews(){return atop('最新消息',`<button class="btn sm" onclick="newsEdit()">＋ 新增消息</button>`)+`<div class="pn"><div class="tw"><table><tr><th>日期</th><th>標題</th><th>摘要</th><th></th></tr>${S.news.map(n=>`<tr><td>${n.date}</td><td><b>${esc(n.t)}</b></td><td style="white-space:normal;color:var(--mut)">${esc(n.x.slice(0,40))}…</td><td style="white-space:nowrap"><button class="btn sm ghost" onclick="newsEdit('${n.id}')">編輯</button> <button class="btn sm ghost" onclick="if(confirm('刪除這則消息？')){S.news=S.news.filter(x=>x.id!=='${n.id}');save();render()}">刪除</button></td></tr>`).join('')}</table></div></div>`}
+function newsEdit(id){const n=id?S.news.find(x=>x.id===id):{id:'',date:dstr(new Date()),t:'',x:''};openM(`<button class="x" onclick="closeM()">×</button><div class="mb"><h2 style="font-size:24px">${id?'編輯消息':'新增消息'}</h2><div class="fm" style="margin-top:14px"><label>日期<input type="date" id="ne_d" value="${n.date}"></label><label>標題<input id="ne_t" value="${esc(n.t)}"></label><label class="w">內容<textarea id="ne_x" style="min-height:160px">${esc(n.x)}</textarea></label></div><div style="display:flex;gap:10px;justify-content:flex-end;margin-top:16px"><button class="btn line" onclick="closeM()">取消</button><button class="btn" onclick="newsSave('${id||''}')">發布</button></div></div>`)}
+function newsSave(id){const g=k=>document.getElementById(k).value.trim();if(!g('ne_t')||!g('ne_x')){toast('請填寫標題與內容');return}const o={date:g('ne_d'),t:g('ne_t'),x:g('ne_x')};if(id)Object.assign(S.news.find(x=>x.id===id),o);else S.news.unshift({id:'n'+Date.now(),...o});S.news.sort((a,b)=>a.date<b.date?1:-1);save();closeM();toast('已發布');render()}
+function aSeo(){const P={home:'首頁',services:'服務與費用',cases:'作品案例',book:'預約丈量'};return atop('SEO 設定','')+`<p style="color:var(--mut);margin-top:-8px">每一頁的標題與描述會寫進網頁標籤，也是 Google 搜尋結果顯示的文字。建議標題 30 字內、描述 80 字內。</p>
+ ${Object.entries(P).map(([k,l])=>{const m=S.seo[k];return`<div class="pn"><h3>${l}</h3><div class="two" style="gap:20px"><div class="fm" style="grid-template-columns:1fr"><label>標題 <span class="cc" id="tc_${k}"></span><input id="se_t_${k}" value="${esc(m.t)}" oninput="seoPrev('${k}')"></label><label>描述 <span class="cc" id="dc_${k}"></span><textarea id="se_d_${k}" style="min-height:80px" oninput="seoPrev('${k}')">${esc(m.d)}</textarea></label></div>
+ <div><small style="color:var(--mut)">Google 搜尋結果預覽</small><div class="gp" id="gp_${k}"></div></div></div></div>`}).join('')}<button class="btn" onclick="seoSave()">儲存</button>`}
+function seoPrev(k){const t=document.getElementById('se_t_'+k).value,d=document.getElementById('se_d_'+k).value;const tc=document.getElementById('tc_'+k),dc=document.getElementById('dc_'+k);
+ tc.textContent=`${t.length} / 30`;tc.className='cc'+(t.length>30?' bad':'');dc.textContent=`${d.length} / 80`;dc.className='cc'+(d.length>80?' bad':'');
+ document.getElementById('gp_'+k).innerHTML=`<div class="u">poplar-design.example ›${k==='home'?'':' '+k}</div><div class="t">${esc(t.length>32?t.slice(0,32)+'…':t)}</div><div class="d">${esc(d.length>86?d.slice(0,86)+'…':d)}</div>`}
+function seoSave(){Object.keys(S.seo).forEach(k=>{S.seo[k]={t:document.getElementById('se_t_'+k).value,d:document.getElementById('se_d_'+k).value}});save();toast('SEO 設定已儲存')}
+function aSite(){const s=S.settings;const th=[['clay','#a8573a','陶土'],['olive','#5f7140','橄欖'],['navy','#2f5b7c','深藍']];
+ return atop('網站設定','')+`<div class="pn"><h3>公司資訊（會同步到頁尾、聯絡頁與 Google 結構化資料）</h3><div class="fm">${[['name','公司名稱'],['phone','電話'],['line','LINE ID'],['email','Email'],['addr','地址'],['hours','營業時間']].map(([k,l])=>`<label>${l}<input id="ss_${k}" value="${esc(s[k])}"></label>`).join('')}</div></div>
+ <div class="pn"><h3>品牌主色</h3><div class="mini">${th.map(([k,c,l])=>`<button class="thm ${s.theme===k?'on':''}" style="background:${c}" title="${l}" onclick="S.settings.theme='${k}';save();render();toast('主色已改為${l}')"></button>`).join('')}</div></div>
+ <button class="btn" onclick="siteSave()">儲存</button>`}
+function siteSave(){['name','phone','line','email','addr','hours'].forEach(k=>S.settings[k]=document.getElementById('ss_'+k).value.trim());save();toast('已儲存');render()}
+/* 共用 */
+function openM(h){document.getElementById('modal').innerHTML=h;document.getElementById('mask').classList.add('on')}
+function closeM(){document.getElementById('mask').classList.remove('on')}
+document.getElementById('mask').addEventListener('click',e=>{if(e.target.id==='mask')closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2400)}
+load();route();
+</script>
+</body>
+</html>
